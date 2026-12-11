@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+**Changes**
+
+- Improvements to parsing speed: value scanning classifies characters with a lookup table (@BraindeadDogge)
+
 ## v3.5.1
 
 No code changes. Patch bump only to address a git tag snafu.
